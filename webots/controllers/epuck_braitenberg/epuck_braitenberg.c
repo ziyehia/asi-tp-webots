@@ -6,6 +6,7 @@
 #include <webots/distance_sensor.h>
 #include <webots/motor.h>
 #include <webots/robot.h>
+#include <webots/light_sensor.h>
 
 #define TIME_STEP 64
 #define NUM_SENSORS 8
@@ -19,6 +20,8 @@ static const double speed_unit = 0.00628;
 static const char *const sensor_names[NUM_SENSORS] = {
   "ps0", "ps1", "ps2", "ps3", "ps4", "ps5", "ps6", "ps7"
 };
+
+
 
 // Les lignes suivent les numéros des capteurs, les colonnes représentent les moteurs, gauche et droite
 // valeurs prises de l'exemple `braitenberg.c`

@@ -3,84 +3,90 @@
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/solids/protos/SolidBox.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/FloorLight.proto"
 
 WorldInfo {
   basicTimeStep 16
 }
 Viewpoint {
-  orientation 0.23760060320503146 -0.6602127931788975 -0.712506155116939 5.347751166957395
-  position -0.9418008044951782 -0.907815415823101 0.9595370225432047
+  orientation 0.05023926532992322 0.9925284277460581 -0.11119054067252046 0.8543921403277784
+  position -1.1432575845942423 0.3394369550664243 1.235414892064934
 }
 TexturedBackground {
 }
 TexturedBackgroundLight {
 }
 E-puck {
-  hidden position_0_0 6299.1712138514795
-  hidden position_0_1 5647.166802890151
-  hidden linearVelocity_0 1.465676807955473e-08 -2.15770971004977e-08 -7.179020455029015e-11
-  hidden angularVelocity_0 -2.8618576809862916e-09 -4.7931887076218896e-09 -3.668901970922221e-08
-  hidden rotation_1 0 0.9999999999999999 0 3.4195360575338287
-  hidden linearVelocity_1 1.558585254968657e-08 -1.4321946226315681e-08 -1.4007484037275518e-10
-  hidden angularVelocity_1 -6.926488926196729e-05 1.489666364723779 0.00012248481879206018
-  hidden rotation_2 0 1 0 4.866397042882646
-  hidden linearVelocity_2 1.3679526475659756e-08 -2.8803972823292763e-08 1.0208634073542998e-11
-  hidden angularVelocity_2 -4.419771263798288e-05 0.9498994551046138 7.807327652075085e-05
-  translation 0.01856421613226116 0.12980481323725485 -9.74813824657604e-06
+  translation -0.30713 0.445116 -9.74814e-06
   rotation 0.02086785336521119 -0.9997132111154232 0.011748541067612464 0.003945081052471051
-  controller "epuck_braitenberg"
+  controller "epuck_braitenberg_and_light"
   version "2"
-}
-SolidBox {
-  translation -0.215759 -0.077173 0.05
-  size 0.1 0.1 0.1
-  appearance PBRAppearance {
-    baseColor 1 0 0
-    baseColorMap ImageTexture {
-      url [
-        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/textures/tagged_wall.jpg"
-      ]
+  turretSlot [
+    PointLight {
+      attenuation 0 0 1
+      location 0 0.3 0
     }
-    roughness 0.5
-    metalness 0
-  }
+  ]
 }
-SolidBox {
-  translation -0.112034 -0.31573 0.05
-  name "box(2)"
-  size 0.1 0.1 0.1
-  appearance PBRAppearance {
-    baseColor 1 0 0
-    baseColorMap ImageTexture {
-      url [
-        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/textures/tagged_wall.jpg"
-      ]
+E-puck {
+  translation -0.20713 0 0
+  rotation 0.02086785336521119 -0.9997132111154232 0.011748541067612464 0.003945081052471051
+  name "e-puck(2)"
+  controller "epuck_braitenberg_and_light"
+  version "2"
+  turretSlot [
+    PointLight {
+      attenuation 0 0 1
+      location 0 0.3 0
     }
-    roughness 0.5
-    metalness 0
-  }
-}
-SolidBox {
-  translation 0.0991213 0.200472 0.05
-  name "box(1)"
-  size 0.1 0.1 0.1
-  appearance PBRAppearance {
-    baseColor 1 0 0
-    baseColorMap ImageTexture {
-      url [
-        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/textures/tagged_wall.jpg"
-      ]
-    }
-    roughness 0.5
-    metalness 0
-  }
+  ]
 }
 RectangleArena {
-  translation 0.0239228 0.00384443 5.55112e-16
+  translation -0.105946 0.0964739 -2.77556e-16
+  name "rectangle arena(2)"
+}
+E-puck {
+  translation 0.3 0.445116 0
+  rotation 0.02086785336521119 -0.9997132111154232 0.011748541067612464 0.003945081052471051
+  name "e-puck(3)"
+  controller "epuck_braitenberg_and_light"
+  version "2"
+  turretSlot [
+    PointLight {
+      attenuation 0 0 1
+      location 0 0.3 0
+    }
+  ]
+}
+E-puck {
+  translation -0.0840693 -0.0119385 0
+  rotation 0.02086785336521119 -0.9997132111154232 0.011748541067612464 0.003945081052471051
+  name "e-puck(1)"
+  controller "epuck_braitenberg_and_light"
+  version "2"
+  turretSlot [
+    PointLight {
+      attenuation 0 0 1
+      location 0 0.3 0
+    }
+  ]
 }
 RectangleArena {
-  translation 0.721458 -0.600277 4.44089e-16
+  translation -0.29619 0.240117 5.55111e-16
   name "rectangle arena(1)"
+  floorSize 0.1 0.1
+}
+RectangleArena {
+  translation -0.315224 -0.130799 5.55111e-16
+  name "rectangle arena(4)"
+  floorSize 0.1 0.1
+}
+RectangleArena {
+  translation 0.173326 -0.233519 3.33066e-16
+  name "rectangle arena(3)"
+  floorSize 0.1 0.1
+}
+FloorLight {
+  scale 0.1
 }
