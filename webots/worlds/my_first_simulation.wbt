@@ -4,89 +4,29 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/project
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/FloorLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
 
 WorldInfo {
   basicTimeStep 16
 }
 Viewpoint {
-  orientation 0.05023926532992322 0.9925284277460581 -0.11119054067252046 0.8543921403277784
-  position -1.1432575845942423 0.3394369550664243 1.235414892064934
+  orientation 0.1530875471586408 0.027388858201104267 -0.9878330088387364 2.791739345258497
+  position 1.5967967274760893 0.45697652423177789 0.7246110067398097
 }
 TexturedBackground {
 }
 TexturedBackgroundLight {
 }
-E-puck {
-  translation -0.30713 0.445116 -9.74814e-06
-  rotation 0.02086785336521119 -0.9997132111154232 0.011748541067612464 0.003945081052471051
-  controller "epuck_braitenberg_and_light"
-  version "2"
-  turretSlot [
-    PointLight {
-      attenuation 0 0 1
-      location 0 0.3 0
-    }
-  ]
-}
-E-puck {
-  translation -0.20713 0 0
-  rotation 0.02086785336521119 -0.9997132111154232 0.011748541067612464 0.003945081052471051
-  name "e-puck(2)"
-  controller "epuck_braitenberg_and_light"
-  version "2"
-  turretSlot [
-    PointLight {
-      attenuation 0 0 1
-      location 0 0.3 0
-    }
-  ]
-}
 RectangleArena {
-  translation -0.105946 0.0964739 -2.77556e-16
+  translation 0 0 0
   name "rectangle arena(2)"
+  floorAppearance Parquetry {
+    type "light strip"
+  }
 }
 E-puck {
-  translation 0.3 0.445116 0
+  translation 0.1536717 0.2357425 0
   rotation 0.02086785336521119 -0.9997132111154232 0.011748541067612464 0.003945081052471051
-  name "e-puck(3)"
-  controller "epuck_braitenberg_and_light"
+  controller "epuck_braitenberg_follow_wall"
   version "2"
-  turretSlot [
-    PointLight {
-      attenuation 0 0 1
-      location 0 0.3 0
-    }
-  ]
-}
-E-puck {
-  translation -0.0840693 -0.0119385 0
-  rotation 0.02086785336521119 -0.9997132111154232 0.011748541067612464 0.003945081052471051
-  name "e-puck(1)"
-  controller "epuck_braitenberg_and_light"
-  version "2"
-  turretSlot [
-    PointLight {
-      attenuation 0 0 1
-      location 0 0.3 0
-    }
-  ]
-}
-RectangleArena {
-  translation -0.29619 0.240117 5.55111e-16
-  name "rectangle arena(1)"
-  floorSize 0.1 0.1
-}
-RectangleArena {
-  translation -0.315224 -0.130799 5.55111e-16
-  name "rectangle arena(4)"
-  floorSize 0.1 0.1
-}
-RectangleArena {
-  translation 0.173326 -0.233519 3.33066e-16
-  name "rectangle arena(3)"
-  floorSize 0.1 0.1
-}
-FloorLight {
-  scale 0.1
 }

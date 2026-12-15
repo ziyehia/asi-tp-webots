@@ -1,6 +1,5 @@
 
-// L'implemntation en C des principes des machines de braitenberg est inspiré
-// par le fichier `braitenberg.c` qui se trouve parmi les exemples de code pour le robot e-puck dans webots
+// This controller is based on the Webots Braitenberg example for the e-puck.
 
 #include <math.h>
 #include <webots/distance_sensor.h>
@@ -28,8 +27,8 @@ static const char *const light_sensor_names[NUM_SENSORS] = {
 };
 
 
-// Les lignes suivent les numéros des capteurs, les colonnes représentent les moteurs, gauche et droite
-// valeurs prises de l'exemple `braitenberg.c`
+// Rows correspond to sensor indices. Columns are the left and right motors.
+// Weights from the Webots Braitenberg example.
 static const double e_puck_matrix[NUM_SENSORS][NUM_WHEELS] = {
   {150, -35},
   {100, -15},
@@ -41,7 +40,7 @@ static const double e_puck_matrix[NUM_SENSORS][NUM_WHEELS] = {
   {-20, 150}
 };
 
-// Couplage croisé : ls0 à ls3 à droite, ls4 à ls7 à gauche.
+// Crossed connections from ls0–ls3 on the right and ls4–ls7 on the left.
 static const double light_matrix[NUM_SENSORS][NUM_WHEELS] = {
   {0.25, 0.0},
   {0.75, 0.0},
@@ -70,6 +69,7 @@ static void initialize(void) {
 
   left_motor = wb_robot_get_device("left wheel motor");
   right_motor = wb_robot_get_device("right wheel motor");
+  // An infinite position target puts the wheels in velocity mode.
   wb_motor_set_position(left_motor, INFINITY);
   wb_motor_set_position(right_motor, INFINITY);
   wb_motor_set_velocity(left_motor, 0.0);
@@ -87,13 +87,14 @@ int main(void) {
     for (int i = 0; i < NUM_SENSORS; ++i) {
       sensors_value[i] = wb_distance_sensor_get_value(sensors[i]);
       const double light_value = wb_light_sensor_get_value(light_sensors[i]);
-      // Sur l’e-puck, la valeur brute diminue quand le capteur reçoit plus de lumière.
+      // The raw e-puck sensor reading decreases as the light level increases.
       light_strength[i] = BOUND(1.0 - light_value / light_dark_value, 0.0, 1.0);
     }
 
     for (int i = 0; i < NUM_WHEELS; ++i) {
       speed[i] = 0.0;
       for (int j = 0; j < NUM_SENSORS; ++j) {
+        // At 512 the proximity term is zero. Above it the weight acts with the opposite sign.
         speed[i] += speed_unit * e_puck_matrix[j][i] * (1.0 - (sensors_value[j] / range));
         speed[i] += light_gain * light_matrix[j][i] * light_strength[j];
       }

@@ -1,6 +1,5 @@
 #include <webots/robot.h>
 
-// Added a new include file
 #include <webots/motor.h>
 
 #define TIME_STEP 64
@@ -10,16 +9,17 @@
 int main(int argc, char **argv) {
   wb_robot_init();
 
-  // get a handler to the motors and set target position to infinity (speed control)
+  // An infinite position target puts the wheels in velocity mode.
   WbDeviceTag left_motor = wb_robot_get_device("left wheel motor");
   WbDeviceTag right_motor = wb_robot_get_device("right wheel motor");
   wb_motor_set_position(left_motor, INFINITY);
   wb_motor_set_position(right_motor, INFINITY);
 
-  // set up the motor speeds at 10% of the MAX_SPEED.
+  // Equal wheel speeds give a straight path.
   wb_motor_set_velocity(left_motor, 0.1 * MAX_SPEED);
   wb_motor_set_velocity(right_motor, 0.1 * MAX_SPEED);
 
+  // Keep advancing the simulation while Webots runs the controller.
   while (wb_robot_step(TIME_STEP) != -1) {
   }
 

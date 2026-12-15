@@ -1,35 +1,13 @@
-/*
- * File:          epuck_avoid_obstacle.c
- * Date:
- * Description:
- * Author:
- * Modifications:
- */
-
-/*
- * You may need to add include files like <webots/distance_sensor.h> or
- * <webots/motor.h>, etc.
- */
+// Starter controller that turns away when a proximity reading crosses a threshold.
 #include <webots/robot.h>
 #include <webots/distance_sensor.h>
 #include <webots/motor.h>
 
-/*
- * You may want to add macros here.
- */
 #define TIME_STEP 64
 #define MAX_SPEED 6.28
 
-/*
- * This is the main program.
- * The arguments of the main function can be specified by the
- * "controllerArgs" field of the Robot node
- */
-// entry point of the controller
 int main(int argc, char **argv) {
-  // initialize the Webots API
   wb_robot_init();
-  // initialize devices
   int i;
   WbDeviceTag ps[8];
   char ps_names[8][4] = {
@@ -42,7 +20,7 @@ for (i = 0; i < 8; i++) {
   wb_distance_sensor_enable(ps[i], TIME_STEP);
 }
 
-  // initialize motors
+  // An infinite position target puts the wheels in velocity mode.
   WbDeviceTag left_motor = wb_robot_get_device("left wheel motor");
   WbDeviceTag right_motor = wb_robot_get_device("right wheel motor");
   wb_motor_set_position(left_motor, INFINITY);
@@ -53,12 +31,10 @@ for (i = 0; i < 8; i++) {
   
   // feedback loop: step simulation until receiving an exit event
   while (wb_robot_step(TIME_STEP) != -1) {
-    // read sensors outputs
     double ps_values[8];
     for (i = 0; i < 8 ; i++)
       ps_values[i] = wb_distance_sensor_get_value(ps[i]);
-    // process behavior
-    // detect obstacles
+    // Each side uses three sensors. The rear sensors do not affect this rule.
     bool right_obstacle =
       ps_values[0] > 80.0 ||
       ps_values[1] > 80.0 ||
@@ -67,11 +43,10 @@ for (i = 0; i < 8; i++) {
       ps_values[5] > 80.0 ||
       ps_values[6] > 80.0 ||
       ps_values[7] > 80.0;
-    // write actuators inputs
-    // initialize motor speeds at 50% of MAX_SPEED.
+    // Drive straight at half speed when both sides are clear.
     double left_speed  = 0.5 * MAX_SPEED;
     double right_speed = 0.5 * MAX_SPEED;
-    // modify speeds according to obstacles
+    // If both sides report an obstacle, the first branch gives a right turn.
     if (left_obstacle) {
       // turn right
       left_speed  = 0.5 * MAX_SPEED;
@@ -82,11 +57,9 @@ for (i = 0; i < 8; i++) {
       left_speed  = -0.5 * MAX_SPEED;
       right_speed = 0.5 * MAX_SPEED;
     }
-    // write actuators inputs
     wb_motor_set_velocity(left_motor, left_speed);
     wb_motor_set_velocity(right_motor, right_speed);
   }
-  // cleanup the Webots API
   wb_robot_cleanup();
-  return 0; //EXIT_SUCCESS
+  return 0;
 }

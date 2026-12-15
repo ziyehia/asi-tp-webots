@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="968" height="449" viewBox="0 0 968 449" role="img" aria-labelledby="title description">
+<title id="title">Cohesion and shared motion during seven six-minute trials</title>
+<desc id="description">A row for each starting layout. Dots show first sustained meetings, light blue intervals show cohesion after meeting, and dark blue intervals show shared motion.</desc>
+<rect width="968" height="449" rx="8" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<circle cx="16" cy="21" r="4.5" fill="#1d2935"/>
+<text x="29" y="27" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">First sustained meeting</text>
+<rect x="245.00" y="13.00" width="22.00" height="14.00" fill="#bcd9e9"/>
+<text x="276" y="27" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Within 45 cm</text>
+<rect x="412.00" y="13.00" width="22.00" height="14.00" fill="#185579"/>
+<text x="443" y="27" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Moving together</text>
+<text x="14" y="79" text-anchor="start" font-size="15" fill="#4b5a68" font-weight="bold">Starting layout</text>
+<text x="259" y="61" text-anchor="end" font-size="14" fill="#4b5a68" font-weight="bold">Closest</text>
+<text x="259" y="79" text-anchor="end" font-size="14" fill="#4b5a68" font-weight="bold">initial pair</text>
+<text x="886" y="61" text-anchor="middle" font-size="14" fill="#4b5a68" font-weight="bold">Moving together</text>
+<text x="886" y="79" text-anchor="middle" font-size="14" fill="#4b5a68" font-weight="bold">after meeting</text>
+<path d="M284.00,89.00 L284.00,382.00" fill="none" stroke="#d7e0e7" />
+<text x="284.0" y="406" text-anchor="middle" font-size="15" fill="#4b5a68" font-weight="normal">0</text>
+<path d="M373.33,89.00 L373.33,382.00" fill="none" stroke="#d7e0e7" />
+<text x="373.3333333333333" y="406" text-anchor="middle" font-size="15" fill="#4b5a68" font-weight="normal">60</text>
+<path d="M462.67,89.00 L462.67,382.00" fill="none" stroke="#d7e0e7" />
+<text x="462.66666666666663" y="406" text-anchor="middle" font-size="15" fill="#4b5a68" font-weight="normal">120</text>
+<path d="M552.00,89.00 L552.00,382.00" fill="none" stroke="#d7e0e7" />
+<text x="552.0" y="406" text-anchor="middle" font-size="15" fill="#4b5a68" font-weight="normal">180</text>
+<path d="M641.33,89.00 L641.33,382.00" fill="none" stroke="#d7e0e7" />
+<text x="641.3333333333333" y="406" text-anchor="middle" font-size="15" fill="#4b5a68" font-weight="normal">240</text>
+<path d="M730.67,89.00 L730.67,382.00" fill="none" stroke="#d7e0e7" />
+<text x="730.6666666666667" y="406" text-anchor="middle" font-size="15" fill="#4b5a68" font-weight="normal">300</text>
+<path d="M820.00,89.00 L820.00,382.00" fill="none" stroke="#d7e0e7" />
+<text x="820.0" y="406" text-anchor="middle" font-size="15" fill="#4b5a68" font-weight="normal">360</text>
+<text x="552.0" y="433" text-anchor="middle" font-size="17" fill="#1d2935" font-weight="normal">Simulation time (s)</text>
+<text x="14" y="117" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Mixed A</text>
+<text x="259" y="117" text-anchor="end" font-size="15" fill="#4b5a68" font-weight="normal">21 cm</text>
+<path d="M284.00,111.00 L820.00,111.00" fill="none" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+<rect x="284.00" y="104.00" width="536.00" height="14.00" fill="#bcd9e9"/>
+<rect x="289.81" y="104.00" width="59.36" height="14.00" fill="#185579"/>
+<rect x="358.52" y="104.00" width="102.63" height="14.00" fill="#185579"/>
+<rect x="469.91" y="104.00" width="105.39" height="14.00" fill="#185579"/>
+<rect x="578.73" y="104.00" width="0.38" height="14.00" fill="#185579"/>
+<rect x="583.40" y="104.00" width="99.39" height="14.00" fill="#185579"/>
+<rect x="686.88" y="104.00" width="6.10" height="14.00" fill="#185579"/>
+<rect x="697.36" y="104.00" width="0.57" height="14.00" fill="#185579"/>
+<rect x="702.41" y="104.00" width="49.07" height="14.00" fill="#185579"/>
+<rect x="755.49" y="104.00" width="1.33" height="14.00" fill="#185579"/>
+<rect x="761.40" y="104.00" width="0.19" height="14.00" fill="#185579"/>
+<rect x="766.07" y="104.00" width="53.93" height="14.00" fill="#185579"/>
+<circle cx="284.00" cy="111" r="4.5" fill="#1d2935" stroke="white" stroke-width="1"/>
+<text x="886" y="117" text-anchor="middle" font-size="18" fill="#185579" font-weight="bold">89%</text>
+<text x="14" y="158" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Mixed D</text>
+<text x="259" y="158" text-anchor="end" font-size="15" fill="#4b5a68" font-weight="normal">15 cm</text>
+<path d="M284.00,152.00 L820.00,152.00" fill="none" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+<rect x="296.01" y="145.00" width="523.99" height="14.00" fill="#bcd9e9"/>
+<rect x="302.39" y="145.00" width="28.97" height="14.00" fill="#185579"/>
+<rect x="339.74" y="145.00" width="84.71" height="14.00" fill="#185579"/>
+<rect x="427.60" y="145.00" width="22.30" height="14.00" fill="#185579"/>
+<rect x="458.09" y="145.00" width="83.19" height="14.00" fill="#185579"/>
+<rect x="551.00" y="145.00" width="88.24" height="14.00" fill="#185579"/>
+<rect x="642.57" y="145.00" width="29.83" height="14.00" fill="#185579"/>
+<rect x="679.73" y="145.00" width="84.81" height="14.00" fill="#185579"/>
+<rect x="767.88" y="145.00" width="9.24" height="14.00" fill="#185579"/>
+<rect x="782.17" y="145.00" width="0.48" height="14.00" fill="#185579"/>
+<rect x="789.79" y="145.00" width="5.62" height="14.00" fill="#185579"/>
+<rect x="799.04" y="145.00" width="0.29" height="14.00" fill="#185579"/>
+<rect x="804.28" y="145.00" width="15.72" height="14.00" fill="#185579"/>
+<circle cx="296.01" cy="152" r="4.5" fill="#1d2935" stroke="white" stroke-width="1"/>
+<text x="302.0064" y="141" text-anchor="start" font-size="12" fill="#4b5a68" font-weight="normal">8.1 s</text>
+<text x="886" y="158" text-anchor="middle" font-size="18" fill="#185579" font-weight="bold">87%</text>
+<text x="14" y="199" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Seed 83</text>
+<text x="259" y="199" text-anchor="end" font-size="15" fill="#4b5a68" font-weight="normal">19 cm</text>
+<path d="M284.00,193.00 L820.00,193.00" fill="none" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+<rect x="284.00" y="186.00" width="536.00" height="14.00" fill="#bcd9e9"/>
+<rect x="291.81" y="186.00" width="54.79" height="14.00" fill="#185579"/>
+<rect x="349.94" y="186.00" width="3.14" height="14.00" fill="#185579"/>
+<rect x="357.66" y="186.00" width="107.10" height="14.00" fill="#185579"/>
+<rect x="468.38" y="186.00" width="4.96" height="14.00" fill="#185579"/>
+<rect x="477.15" y="186.00" width="0.48" height="14.00" fill="#185579"/>
+<rect x="482.11" y="186.00" width="32.59" height="14.00" fill="#185579"/>
+<rect x="518.22" y="186.00" width="6.00" height="14.00" fill="#185579"/>
+<rect x="528.13" y="186.00" width="0.10" height="14.00" fill="#185579"/>
+<rect x="532.70" y="186.00" width="83.76" height="14.00" fill="#185579"/>
+<rect x="620.08" y="186.00" width="2.38" height="14.00" fill="#185579"/>
+<rect x="626.66" y="186.00" width="96.81" height="14.00" fill="#185579"/>
+<rect x="732.72" y="186.00" width="85.38" height="14.00" fill="#185579"/>
+<circle cx="284.00" cy="193" r="4.5" fill="#1d2935" stroke="white" stroke-width="1"/>
+<text x="886" y="199" text-anchor="middle" font-size="18" fill="#185579" font-weight="bold">89%</text>
+<text x="14" y="240" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Wide, mostly inward</text>
+<text x="259" y="240" text-anchor="end" font-size="15" fill="#4b5a68" font-weight="normal">59 cm</text>
+<path d="M284.00,234.00 L820.00,234.00" fill="none" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+<rect x="301.63" y="227.00" width="518.37" height="14.00" fill="#bcd9e9"/>
+<rect x="310.01" y="227.00" width="62.80" height="14.00" fill="#185579"/>
+<rect x="383.67" y="227.00" width="99.10" height="14.00" fill="#185579"/>
+<rect x="492.78" y="227.00" width="85.00" height="14.00" fill="#185579"/>
+<rect x="581.11" y="227.00" width="1.33" height="14.00" fill="#185579"/>
+<rect x="590.16" y="227.00" width="68.99" height="14.00" fill="#185579"/>
+<rect x="673.16" y="227.00" width="51.07" height="14.00" fill="#185579"/>
+<rect x="727.86" y="227.00" width="7.91" height="14.00" fill="#185579"/>
+<rect x="739.58" y="227.00" width="0.10" height="14.00" fill="#185579"/>
+<rect x="744.15" y="227.00" width="74.52" height="14.00" fill="#185579"/>
+<circle cx="301.63" cy="234" r="4.5" fill="#1d2935" stroke="white" stroke-width="1"/>
+<text x="307.6284444444444" y="223" text-anchor="start" font-size="12" fill="#4b5a68" font-weight="normal">11.8 s</text>
+<text x="886" y="240" text-anchor="middle" font-size="18" fill="#185579" font-weight="bold">87%</text>
+<text x="14" y="281" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Wide, mixed headings</text>
+<text x="259" y="281" text-anchor="end" font-size="15" fill="#4b5a68" font-weight="normal">68 cm</text>
+<path d="M284.00,275.00 L820.00,275.00" fill="none" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+<rect x="353.66" y="268.00" width="466.34" height="14.00" fill="#bcd9e9"/>
+<rect x="362.04" y="268.00" width="19.92" height="14.00" fill="#185579"/>
+<rect x="393.39" y="268.00" width="83.95" height="14.00" fill="#185579"/>
+<rect x="502.02" y="268.00" width="0.29" height="14.00" fill="#185579"/>
+<rect x="518.60" y="268.00" width="1.81" height="14.00" fill="#185579"/>
+<rect x="528.80" y="268.00" width="3.24" height="14.00" fill="#185579"/>
+<rect x="540.90" y="268.00" width="16.58" height="14.00" fill="#185579"/>
+<rect x="557.67" y="268.00" width="6.10" height="14.00" fill="#185579"/>
+<rect x="567.48" y="268.00" width="106.82" height="14.00" fill="#185579"/>
+<rect x="683.17" y="268.00" width="101.29" height="14.00" fill="#185579"/>
+<rect x="791.32" y="268.00" width="6.48" height="14.00" fill="#185579"/>
+<rect x="801.70" y="268.00" width="18.30" height="14.00" fill="#185579"/>
+<circle cx="353.66" cy="275" r="4.5" fill="#1d2935" stroke="white" stroke-width="1"/>
+<text x="359.65617777777777" y="264" text-anchor="start" font-size="12" fill="#4b5a68" font-weight="normal">46.8 s</text>
+<text x="886" y="281" text-anchor="middle" font-size="18" fill="#185579" font-weight="bold">78%</text>
+<text x="14" y="322" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Wide, outward</text>
+<text x="259" y="322" text-anchor="end" font-size="15" fill="#4b5a68" font-weight="normal">68 cm</text>
+<path d="M284.00,316.00 L820.00,316.00" fill="none" stroke="#e1e8ed" stroke-dasharray="4 5"/>
+<rect x="725.09" y="309.00" width="94.91" height="14.00" fill="#bcd9e9"/>
+<rect x="731.19" y="309.00" width="1.33" height="14.00" fill="#185579"/>
+<rect x="734.14" y="309.00" width="44.21" height="14.00" fill="#185579"/>
+<rect x="782.17" y="309.00" width="0.57" height="14.00" fill="#185579"/>
+<rect x="792.65" y="309.00" width="16.58" height="14.00" fill="#185579"/>
+<circle cx="725.09" cy="316" r="4.5" fill="#1d2935" stroke="white" stroke-width="1"/>
+<text x="731.0922666666665" y="305" text-anchor="start" font-size="12" fill="#4b5a68" font-weight="normal">296.3 s</text>
+<text x="886" y="322" text-anchor="middle" font-size="18" fill="#185579" font-weight="bold">66%</text>
+<text x="14" y="363" text-anchor="start" font-size="16" fill="#1d2935" font-weight="normal">Widest, outward</text>
+<text x="259" y="363" text-anchor="end" font-size="15" fill="#4b5a68" font-weight="normal">88 cm</text>
+<path d="M284.00,357.00 L820.00,357.00" fill="none" stroke="#b7c1ca" stroke-dasharray="4 5"/>
+<rect x="476.00" y="347.00" width="153.00" height="20.00" fill="white"/>
+<text x="552" y="362" text-anchor="middle" font-size="14" fill="#4b5a68" font-weight="normal">No sustained meeting</text>
+<text x="886" y="363" text-anchor="middle" font-size="17" fill="#4b5a68" font-weight="normal">—</text>
+</g></svg>

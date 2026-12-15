@@ -1,0 +1,35 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0.1530875471586408 0.027388858201104267 -0.9878330088387364 2.791739345258497
+  position 1.5967967274760893 0.45697652423177789 0.7246110067398097
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0 0 0
+  floorAppearance Parquetry {
+    type "light strip"
+  }
+}
+E-puck {
+  translation -0.312259 -0.44 0
+  controller "epuck_braitenberg_follow_wall"
+  supervisor TRUE
+  controllerArgs [
+    "--log"
+    "../../data/wall_follow/acquisition/square-near.csv"
+  ]
+  version "2"
+}

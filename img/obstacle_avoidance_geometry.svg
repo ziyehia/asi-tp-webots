@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="264" viewBox="0 0 480 264" role="img" aria-labelledby="title description">
+  <title id="title">Clearance during a head-on approach and a 90° turn</title>
+  <desc id="description">Three circles show the robot when the wall becomes detectable, at the next update and after turning. The initial gap d is split into travel vT, advance R during the turn and remaining clearance.</desc>
+  <rect width="480" height="264" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="14" fill="#203343">
+    <rect x="424" y="12" width="12" height="228" fill="#dae2e8"/>
+    <path d="M424 12V240" stroke="#354958" stroke-width="3"/>
+    <text x="442" y="32">Wall</text>
+
+    <!-- The rightmost point of each circular footprint sets the wall gap. -->
+    <path d="M84 152V238 M204 152V206 M310 46V206" stroke="#82929f" stroke-dasharray="4 4"/>
+    <g fill="#eaf3fb" stroke="#31739d" stroke-width="1.6">
+      <circle cx="60" cy="152" r="24"/>
+      <circle cx="180" cy="152" r="24"/>
+      <circle cx="286" cy="46" r="24"/>
+    </g>
+    <path d="M180 152V123 M180 100V46H286" fill="none" stroke="#768590" stroke-dasharray="4 4"/>
+    <circle cx="180" cy="46" r="3" fill="#536574"/>
+    <text x="168" y="51" text-anchor="end">Turn centre</text>
+    <text x="233" y="38" text-anchor="middle" font-style="italic" font-size="16">R</text>
+    <path d="M60 152H180 A106 106 0 0 0 286 46V12" fill="none" stroke="#0067a8" stroke-width="3"/>
+    <g fill="#0067a8">
+      <circle cx="60" cy="152" r="4"/>
+      <circle cx="180" cy="152" r="4"/>
+      <circle cx="286" cy="46" r="4"/>
+      <path d="M126 152l-11 -5v10Z M286 7l-5 11h10Z"/>
+    </g>
+    <text x="60" y="116" text-anchor="middle">In range</text>
+    <text x="168" y="116" text-anchor="middle">Turn begins</text>
+    <text x="322" y="51">After 90°</text>
+
+    <path d="M84 200H310 M84 194V206 M204 194V206 M310 194V206 M84 231H424 M84 225V237" fill="none" stroke="#354958" stroke-width="1.6"/>
+    <path d="M311 200H423" stroke="#087361" stroke-width="3"/>
+    <g text-anchor="middle">
+      <g font-size="16" font-style="italic">
+        <text x="144" y="191">vT</text>
+        <text x="257" y="191">R</text>
+      </g>
+      <text x="367" y="191" fill="#086758">Clearance</text>
+      <text x="254" y="252">Initial gap d</text>
+    </g>
+  </g>
+</svg>

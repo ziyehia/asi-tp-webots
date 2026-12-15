@@ -1,6 +1,5 @@
 
-// L'implemntation en C des principes des machines de braitenberg est inspiré
-// par le fichier `braitenberg.c` qui se trouve parmi les exemples de code pour le robot e-puck dans webots
+// This controller is based on the Webots Braitenberg example for the e-puck.
 
 #include <math.h>
 #include <webots/distance_sensor.h>
@@ -23,8 +22,8 @@ static const char *const sensor_names[NUM_SENSORS] = {
 
 
 
-// Les lignes suivent les numéros des capteurs, les colonnes représentent les moteurs, gauche et droite
-// valeurs prises de l'exemple `braitenberg.c`
+// Rows correspond to sensor indices. Columns are the left and right motors.
+// Weights from the Webots Braitenberg example.
 static const double e_puck_matrix[NUM_SENSORS][NUM_WHEELS] = {
   {150, -35},
   {100, -15},
@@ -50,6 +49,7 @@ static void initialize(void) {
 
   left_motor = wb_robot_get_device("left wheel motor");
   right_motor = wb_robot_get_device("right wheel motor");
+  // An infinite position target puts the wheels in velocity mode.
   wb_motor_set_position(left_motor, INFINITY);
   wb_motor_set_position(right_motor, INFINITY);
   wb_motor_set_velocity(left_motor, 0.0);
@@ -69,6 +69,7 @@ int main(void) {
     for (int i = 0; i < NUM_WHEELS; ++i) {
       speed[i] = 0.0;
       for (int j = 0; j < NUM_SENSORS; ++j)
+        // At 512 the proximity term is zero. Above it the weight acts with the opposite sign.
         speed[i] += speed_unit * e_puck_matrix[j][i] * (1.0 - (sensors_value[j] / range));
 
       speed[i] = BOUND(speed[i], -max_speed, max_speed);

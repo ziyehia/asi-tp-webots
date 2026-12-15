@@ -1,0 +1,88 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  randomSeed 83
+}
+Viewpoint {
+  orientation -0.1272800409967992 0.5561106941356062 0.8213042597185696 0.5435556147670856
+  position -4.20140299178817 -1.7034678033930197 1.7389367852493316
+}
+TexturedBackground {
+}
+RectangleArena {
+  floorSize 3 3
+}
+DEF R0 E-puck {
+  translation 0.2185409 -0.0002856 0
+  rotation 0 0 1 -2.5843104
+  version "2"
+  controller "epuck_collective_follow"
+  turretSlot [
+    Compass { name "local compass" }
+    PointLight {
+      location 0.0095 0 0.035
+      attenuation 0 0 12
+    }
+  ]
+}
+DEF R1 E-puck {
+  translation 0.0535771 0.1443081 0
+  rotation 0 0 1 0.9411767
+  name "e-puck(1)"
+  version "2"
+  controller "epuck_collective_follow"
+  turretSlot [
+    Compass { name "local compass" }
+    PointLight {
+      location 0.0095 0 0.035
+      attenuation 0 0 12
+    }
+  ]
+}
+DEF R2 E-puck {
+  translation -0.1297277 0.1170323 0
+  rotation 0 0 1 2.0021333
+  name "e-puck(2)"
+  version "2"
+  controller "epuck_collective_follow"
+  turretSlot [
+    Compass { name "local compass" }
+    PointLight {
+      location 0.0095 0 0.035
+      attenuation 0 0 12
+    }
+  ]
+}
+DEF R3 E-puck {
+  translation -0.1441768 -0.0744907 0
+  rotation 0 0 1 -1.2484042
+  name "e-puck(3)"
+  version "2"
+  controller "epuck_collective_follow"
+  turretSlot [
+    Compass { name "local compass" }
+    PointLight {
+      location 0.0095 0 0.035
+      attenuation 0 0 12
+    }
+  ]
+}
+DEF R4 E-puck {
+  translation 0.0766901 -0.1716855 0
+  rotation 0 0 1 0.7926394
+  name "e-puck(4)"
+  version "2"
+  controller "epuck_collective_follow"
+  turretSlot [
+    Compass { name "local compass" }
+    PointLight {
+      location 0.0095 0 0.035
+      attenuation 0 0 12
+    }
+  ]
+}
